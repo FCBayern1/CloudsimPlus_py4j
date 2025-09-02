@@ -1,0 +1,30 @@
+======================================================================
+FEDERATED RL GREEN ENERGY SCHEDULING - SUMMARY REPORT
+======================================================================
+
+EPISODE STATISTICS:
+  Total Episodes: 50
+  Average Reward: 593.621
+  Best Reward: 789.854 (Episode 1)
+  Reward Improvement: -255.506
+
+GREEN ENERGY METRICS:
+  Average Green Ratio: 42.54%
+  Final Green Ratio: 65.19%
+  Average Green Utilization: 42.01%
+  Best Green Utilization: 97.67%
+
+CARBON EMISSIONS:
+  Total Carbon Emissions: 2839.293 kg CO2
+  Average per Episode: 56.786 kg CO2
+  Reduction (first vs last): -47.957 kg CO2
+
+PERFORMANCE METRICS:
+  Average Makespan: 726491.09s
+  Best Makespan: 7600.57s
+
+TRAINING STATISTICS:
+  Global Agent: 50 updates
+  Active Local Agents: 10/10
+  Total Local Updates: 500
+  Average Updates per Active Agent: 50.0
